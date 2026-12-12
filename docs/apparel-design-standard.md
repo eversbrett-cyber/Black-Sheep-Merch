@@ -16,3 +16,9 @@ Standalone sayings, jokes, observations and artwork may freestyle placement, typ
 One catalog entry per unique finished design and print layout. Each approved Personality Series layout is a separate product listing with its own artwork, previews and pricing structure. Garment style, color and size are selectable variants within that listing, not separate catalog cards. Favorites identify the specific finished layout. Preview applicable placements and reflect actual supplier availability and pricing once integrated. Sleeve and multiple print locations require supplier validation.
 
 Status: design standard approved; catalog layout separation, tank top support and supplier validation pending.
+
+## Design system flexibility
+The standard layouts are reusable defaults, not mandatory restrictions. Product-specific exceptions are permitted. Standardize repetitive development and shopping decisions while preserving creative freedom. Personality Series designs may communicate personality through artwork alone; sayings are not required. Black Sheep Originals sheep-character merchandise is a flagship Personality Series with flexible artwork and placements, sharing the same catalog and variant architecture. Character names and final artwork remain subject to individual approval. Independent designs remain freestyle.
+
+## Proposed related-product discovery
+Link alternative approved layouts of the same saying or artwork directly from product pages while preserving separate product listings. This is a proposed storefront enhancement, not yet implemented.
