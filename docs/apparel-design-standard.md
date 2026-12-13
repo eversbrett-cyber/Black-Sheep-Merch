@@ -20,5 +20,8 @@ Status: design standard approved; catalog layout separation, tank top support an
 ## Design system flexibility
 The standard layouts are reusable defaults, not mandatory restrictions. Product-specific exceptions are permitted. Standardize repetitive development and shopping decisions while preserving creative freedom. Personality Series designs may communicate personality through artwork alone; sayings are not required. Black Sheep Originals sheep-character merchandise is a flagship Personality Series with flexible artwork and placements, sharing the same catalog and variant architecture. Character names and final artwork remain subject to individual approval. Independent designs remain freestyle.
 
-## Proposed related-product discovery
-Link alternative approved layouts of the same saying or artwork directly from product pages while preserving separate product listings. This is a proposed storefront enhancement, not yet implemented.
+## Approved related-product discovery
+Link alternative approved layouts of the same saying or artwork directly from product pages while preserving separate product listings. Approved by Brett; implementation pending.
+
+## Distribution and growth architecture
+Owner direction: low-upfront-cost POD business, organic growth, future affiliate/referral and partner-site distribution. Maintain a central catalog and stable shareable product and collection URLs, unique product/design IDs, related-layout links, and compatibility with future referral attribution. Evaluate direct links, affiliate commissions, embedded products, curated partner landing pages, social commerce and marketplace integrations. These are development directions, not approved vendors or commission rates. Defer paid affiliate infrastructure until justified. Validate contribution margin, payout timing, fulfillment charges, refunds, taxes and working capital before accepting orders. No live commerce or affiliate integration implemented yet.
