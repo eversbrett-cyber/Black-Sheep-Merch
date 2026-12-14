@@ -8,3 +8,11 @@ const collections=[{id:'bso',name:'Black Sheep Originals',type:'brand'},{id:'ssw
 const productCategories=[{id:'clothing',name:'Clothing'},{id:'other',name:'The Other Stuff'}];
 for(const p of catalog){p.categoryId='clothing';p.collectionId=collections.find(c=>c.name===p.collection).id;p.designFamilyId=p.series==='Signature Logo'?p.collectionId+'-signature':p.group;p.artworkId=p.designFamilyId;p.regionIds=[];p.imagery={product:[],model:[],lifestyle:[]};p.status='prototype';}
 const relatedProducts=(p)=>catalog.filter(q=>q.id!==p.id).map(q=>({product:q,rank:q.designFamilyId===p.designFamilyId?1:q.collectionId===p.collectionId?2:0})).filter(x=>x.rank).sort((a,b)=>a.rank-b.rank);
+
+for(const [id,title,collectionId,designFamilyId,productType,options,lines,series] of [
+['other-01','Black Sheep Signature Mug','bso','bso-signature','Mug',['11 oz','15 oz'],['BLACK SHEEP'],'Signature Logo'],
+['other-02',"Founder's Edition Mug",'bso','bso-06','Mug',['11 oz','15 oz'],["FOUNDER'S EDITION"],'Personality'],
+['other-03','Sawdust & Swear Words Tumbler','ssw','ssw-signature','Tumbler',['20 oz','30 oz'],['SAWDUST &','SWEAR WORDS'],'Signature Logo'],
+['other-04','Black Sheep Kitchen Cutting Board','bsk','bsk-signature','Cutting board',['Small','Large'],['BLACK SHEEP','KITCHEN'],'Signature Logo']
+])catalog.push({id,title,collectionId,collection:collections.find(c=>c.id===collectionId).name,designFamilyId,artworkId:designFamilyId,categoryId:'other',productType,options,lines,series,layout:'O1',group:designFamilyId,regionIds:[],imagery:{product:[],model:[],lifestyle:[]},commerceVariants:{},status:'prototype',artPending:true});
+layouts.O1='Product front';
